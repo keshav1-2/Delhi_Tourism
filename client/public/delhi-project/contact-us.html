@@ -1,83 +1,99 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us - Delhi Tourism</title>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;500&display=swap');
-        :root { --primary: #d35400; --secondary: #2c3e50; --accent: #e67e22; --bg: #f5f6fa; --text: #2d3436; }
-        body { margin: 0; padding: 0; font-family: 'Roboto', sans-serif; background-color: var(--bg); color: var(--text); }
-        header { background: linear-gradient(135deg, var(--primary), var(--accent)); color: white; padding: 0; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
-        .nav-wrapper { padding: 1rem; }
-        nav { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; max-width: 1200px; margin: 0 auto; }
-        nav a { color: white; text-decoration: none; font-weight: 500; padding: 0.5rem 0.8rem; border-radius: 4px; transition: all 0.3s; font-size: 0.9rem; border: 1px solid transparent; }
-        nav a:hover, nav a.active { background: white; color: var(--primary); transform: translateY(-2px); border-color: rgba(255,255,255,0.5); }
-        .hero { height: 40vh; background-image: url('images/delhi_tourism_cultur_d9bef079.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; position: relative; color: white; text-align: center; }
-        .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.8)); }
-        .hero-content { position: relative; z-index: 1; max-width: 800px; padding: 2rem; }
-        h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 0.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
-        .container { max-width: 800px; margin: 3rem auto; padding: 0 1.5rem; }
-        .content-box { background: white; padding: 2.5rem; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); margin-bottom: 2rem; }
-        .form-group { margin-bottom: 1.5rem; }
-        label { display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--secondary); }
-        input, textarea { width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 6px; font-family: 'Roboto', sans-serif; box-sizing: border-box; transition: border-color 0.3s; }
-        input:focus, textarea:focus { border-color: var(--primary); outline: none; }
-        button[type="submit"] { background: var(--primary); color: white; padding: 1rem 2rem; border: none; border-radius: 50px; cursor: pointer; font-size: 1rem; font-weight: 500; transition: all 0.3s; width: 100%; margin-top: 1rem; }
-        button[type="submit"]:hover { background: var(--secondary); transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
-        footer { background: var(--secondary); color: white; text-align: center; padding: 3rem 1rem; margin-top: 4rem; }
-    </style>
 </head>
-<body>
-    <header>
-        <div class="nav-wrapper">
-            <nav>
-                <a href="index.html">Home</a>
-                <a href="akshardham.html">Akshardham</a>
-                <a href="lotus-temple.html">Lotus Temple</a>
-                <a href="humayun-tomb.html">Humayun's Tomb</a>
-                <a href="old-fort.html">Old Fort</a>
-                <a href="india-gate.html">India Gate</a>
-                <a href="red-fort.html">Red Fort</a>
-                <a href="connaught-place.html">Connaught Place</a>
-                <a href="about-us.html">About Us</a>
-                <a href="contact-us.html" class="active">Contact Us</a>
-            </nav>
-        </div>
-    </header>
+<body bgcolor="#f5f6fa" text="#2d3436" link="#d35400" vlink="#2c3e50" alink="#e67e22" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
 
-    <div class="hero">
-        <div class="hero-content">
-            <h1>Contact Us</h1>
-            <p style="font-size: 1.2rem;">We'd love to hear from you.</p>
-        </div>
-    </div>
+    <!-- Header Navigation -->
+    <table width="100%" bgcolor="#d35400" cellpadding="15" cellspacing="0" border="0">
+        <tr>
+            <td align="center">
+                <font face="Arial, Helvetica, sans-serif" size="3">
+                    <b>
+                        <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
+                        <a href="akshardham.html"><font color="#ffffff">Akshardham</font></a> &nbsp;|&nbsp;
+                        <a href="lotus-temple.html"><font color="#ffffff">Lotus Temple</font></a> &nbsp;|&nbsp;
+                        <a href="humayun-tomb.html"><font color="#ffffff">Humayun's Tomb</font></a> &nbsp;|&nbsp;
+                        <a href="old-fort.html"><font color="#ffffff">Old Fort</font></a> &nbsp;|&nbsp;
+                        <a href="india-gate.html"><font color="#ffffff">India Gate</font></a> &nbsp;|&nbsp;
+                        <a href="red-fort.html"><font color="#ffffff">Red Fort</font></a> &nbsp;|&nbsp;
+                        <a href="connaught-place.html"><font color="#ffffff">Connaught Place</font></a> &nbsp;|&nbsp;
+                        <a href="about-us.html"><font color="#ffffff">About Us</font></a> &nbsp;|&nbsp;
+                        <a href="contact-us.html"><font color="#ffffff"><u>Contact Us</u></font></a>
+                    </b>
+                </font>
+            </td>
+        </tr>
+    </table>
 
-    <div class="container">
-        <div class="content-box">
-            <form action="#">
-                <div class="form-group">
-                    <label for="name">Full Name</label>
-                    <input type="text" id="name" name="name" placeholder="John Doe" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
-                </div>
-                <div class="form-group">
-                    <label for="subject">Subject</label>
-                    <input type="text" id="subject" name="subject" placeholder="Tour Inquiry" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
-                </div>
-                <button type="submit">Send Message</button>
-            </form>
-        </div>
-    </div>
+    <!-- Hero Section -->
+    <table width="100%" height="250" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td background="images/delhi_tourism_cultur_d9bef079.jpg" align="center" valign="middle" bgcolor="#000000">
+                <font face="Georgia, Times New Roman, serif" size="7" color="#ffffff">Contact Us</font><br>
+                <font face="Arial, Helvetica, sans-serif" size="4" color="#ffffff">We'd love to hear from you.</font>
+            </td>
+        </tr>
+    </table>
 
-    <footer>
-    </footer>
+    <br><br>
+
+    <!-- Content -->
+    <table width="600" align="center" cellpadding="30" cellspacing="0" border="1" bordercolor="#dddddd" bgcolor="#ffffff">
+        <tr>
+            <td>
+                <form action="#">
+                    <table width="100%" cellpadding="10" cellspacing="0" border="0">
+                        <tr>
+                            <td>
+                                <font face="Arial, Helvetica, sans-serif" size="3" color="#2c3e50"><b>Full Name:</b></font><br>
+                                <input type="text" name="name" size="40">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <font face="Arial, Helvetica, sans-serif" size="3" color="#2c3e50"><b>Email Address:</b></font><br>
+                                <input type="text" name="email" size="40">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <font face="Arial, Helvetica, sans-serif" size="3" color="#2c3e50"><b>Subject:</b></font><br>
+                                <input type="text" name="subject" size="40">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <font face="Arial, Helvetica, sans-serif" size="3" color="#2c3e50"><b>Message:</b></font><br>
+                                <textarea name="message" rows="6" cols="40"></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="center">
+                                <input type="submit" value="Send Message">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- Footer -->
+    <table width="100%" bgcolor="#2c3e50" cellpadding="20" cellspacing="0" border="0">
+        <tr>
+            <td align="center">
+                 <font face="Arial" size="2" color="#ffffff">
+                    <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
+                    <a href="about-us.html"><font color="#ffffff">About</font></a> &nbsp;|&nbsp;
+                    <a href="contact-us.html"><font color="#ffffff">Contact</font></a>
+                </font>
+            </td>
+        </tr>
+    </table>
+
 </body>
 </html>

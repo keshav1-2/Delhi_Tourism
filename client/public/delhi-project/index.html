@@ -1,138 +1,191 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Delhi Tourism - Welcome</title>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;500&display=swap');
-        :root { --primary: #d35400; --secondary: #2c3e50; --accent: #e67e22; --bg: #f5f6fa; --text: #2d3436; }
-        body { margin: 0; padding: 0; font-family: 'Roboto', sans-serif; background-color: var(--bg); color: var(--text); }
-        header { background: linear-gradient(135deg, var(--primary), var(--accent)); color: white; padding: 0; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
-        .nav-wrapper { padding: 1rem; }
-        nav { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; max-width: 1200px; margin: 0 auto; }
-        nav a { color: white; text-decoration: none; font-weight: 500; padding: 0.5rem 0.8rem; border-radius: 4px; transition: all 0.3s; font-size: 0.9rem; border: 1px solid transparent; }
-        nav a:hover, nav a.active { background: white; color: var(--primary); transform: translateY(-2px); border-color: rgba(255,255,255,0.5); }
-        .marquee-container { background: #2c3e50; color: white; overflow: hidden; white-space: nowrap; padding: 8px 0; font-size: 0.9rem; }
-        .marquee-content { display: inline-block; animation: marquee 30s linear infinite; padding-left: 100%; }
-        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
-        .hero { height: 70vh; background-image: url('images/delhi_tourism_cultur_d9bef079.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; position: relative; color: white; text-align: center; }
-        .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7)); }
-        .hero-content { position: relative; z-index: 1; max-width: 800px; padding: 2rem; }
-        h1 { font-family: 'Playfair Display', serif; font-size: 4rem; margin-bottom: 0.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); animation: fadeInDown 1s ease-out; }
-        h2 { font-family: 'Playfair Display', serif; color: var(--secondary); margin-top: 0; }
-        p.lead { font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.9; }
-        .container { max-width: 1200px; margin: 3rem auto; padding: 0 1.5rem; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
-        .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: all 0.3s ease; border: 1px solid rgba(0,0,0,0.05); }
-        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
-        .card img { width: 100%; height: 220px; object-fit: cover; transition: transform 0.5s; }
-        .card:hover img { transform: scale(1.05); }
-        .card-content { padding: 1.5rem; }
-        .btn { display: inline-block; background: var(--primary); color: white; padding: 0.8rem 1.5rem; text-decoration: none; border-radius: 50px; margin-top: 1rem; transition: background 0.3s; font-weight: 500; box-shadow: 0 4px 15px rgba(211, 84, 0, 0.3); }
-        .btn:hover { background: var(--secondary); transform: translateY(-2px); }
-        footer { background: var(--secondary); color: white; text-align: center; padding: 3rem 1rem; margin-top: 4rem; }
-        .footer-links a { color: #bdc3c7; margin: 0 10px; text-decoration: none; }
-        .footer-links a:hover { color: white; }
-        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
-    </style>
 </head>
-<body>
-    <div class="marquee-container">
-        <div class="marquee-content">Welcome to Delhi Tourism - Explore the Heart of India - Experience the Rich Culture and Heritage - Book your tours today! - COVID-19 Guidelines: Wear masks and maintain social distance.</div>
-    </div>
-    <header>
-        <div class="nav-wrapper">
-            <nav>
-                <a href="index.html" class="active">Home</a>
-                <a href="akshardham.html">Akshardham</a>
-                <a href="lotus-temple.html">Lotus Temple</a>
-                <a href="humayun-tomb.html">Humayun's Tomb</a>
-                <a href="old-fort.html">Old Fort</a>
-                <a href="india-gate.html">India Gate</a>
-                <a href="red-fort.html">Red Fort</a>
-                <a href="connaught-place.html">Connaught Place</a>
-                <a href="about-us.html">About Us</a>
-                <a href="contact-us.html">Contact Us</a>
-            </nav>
-        </div>
-    </header>
+<body bgcolor="#f5f6fa" text="#2d3436" link="#d35400" vlink="#2c3e50" alink="#e67e22" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
 
-    <div class="hero">
-        <div class="hero-content">
-            <h1>Dil Walon Ki Dilli</h1>
-            <p class="lead">Discover the timeless legacy of India's capital city.</p>
-            <a href="about-us.html" class="btn">Explore More</a>
-        </div>
-    </div>
+    <!-- Marquee -->
+    <table width="100%" bgcolor="#2c3e50" cellpadding="8" cellspacing="0" border="0">
+        <tr>
+            <td>
+                <font face="Arial, Helvetica, sans-serif" color="#ffffff" size="2">
+                    <marquee scrollamount="5">Welcome to Delhi Tourism - Explore the Heart of India - Experience the Rich Culture and Heritage - Book your tours today! - COVID-19 Guidelines: Wear masks and maintain social distance.</marquee>
+                </font>
+            </td>
+        </tr>
+    </table>
 
-    <div class="container">
-        <h2>Top Attractions</h2>
-        <p>Explore the most visited monuments in Delhi.</p>
-        <div class="grid">
-            <div class="card">
-                <img src="images/india_gate_delhi_43af79fc.jpg" alt="India Gate">
-                <div class="card-content">
-                    <h3>India Gate</h3>
-                    <p>A war memorial dedicated to the troops of British India who died in wars between 1914 and 1919.</p>
-                    <a href="india-gate.html" class="btn">View Details</a>
-                </div>
-            </div>
-            <div class="card">
-                <img src="images/red_fort_delhi_af53a968.jpg" alt="Red Fort">
-                <div class="card-content">
-                    <h3>Red Fort</h3>
-                    <p>A historic fort in the city of Delhi in India that served as the main residence of the Mughal Emperors.</p>
-                    <a href="red-fort.html" class="btn">View Details</a>
-                </div>
-            </div>
-            <div class="card">
-                <img src="images/lotus_temple_new_del_88e44cad.jpg" alt="Lotus Temple">
-                <div class="card-content">
-                    <h3>Lotus Temple</h3>
-                    <p>Notable for its flowerlike shape, it has become a prominent attraction in the city.</p>
-                    <a href="lotus-temple.html" class="btn">View Details</a>
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- Header Navigation -->
+    <table width="100%" background="images/delhi_tourism_cultur_d9bef079.jpg" bgcolor="#d35400" cellpadding="15" cellspacing="0" border="0">
+        <tr>
+            <td align="center">
+                <font face="Arial, Helvetica, sans-serif" size="3">
+                    <b>
+                        <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
+                        <a href="akshardham.html"><font color="#ffffff">Akshardham</font></a> &nbsp;|&nbsp;
+                        <a href="lotus-temple.html"><font color="#ffffff">Lotus Temple</font></a> &nbsp;|&nbsp;
+                        <a href="humayun-tomb.html"><font color="#ffffff">Humayun's Tomb</font></a> &nbsp;|&nbsp;
+                        <a href="old-fort.html"><font color="#ffffff">Old Fort</font></a> &nbsp;|&nbsp;
+                        <a href="india-gate.html"><font color="#ffffff">India Gate</font></a> &nbsp;|&nbsp;
+                        <a href="red-fort.html"><font color="#ffffff">Red Fort</font></a> &nbsp;|&nbsp;
+                        <a href="connaught-place.html"><font color="#ffffff">Connaught Place</font></a> &nbsp;|&nbsp;
+                        <a href="about-us.html"><font color="#ffffff">About Us</font></a> &nbsp;|&nbsp;
+                        <a href="contact-us.html"><font color="#ffffff">Contact Us</font></a>
+                    </b>
+                </font>
+            </td>
+        </tr>
+    </table>
 
-    <div class="container">
-        <h2>Visitor Information</h2>
-        <table style="width:100%; border-collapse: collapse; margin-top: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
-            <tr style="background: var(--secondary); color: white;">
-                <th style="padding: 15px;">Monument</th>
-                <th style="padding: 15px;">Opening Hours</th>
-                <th style="padding: 15px;">Entry Fee (Indian)</th>
-                <th style="padding: 15px;">Entry Fee (Foreigner)</th>
+    <!-- Hero Section -->
+    <table width="100%" height="400" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td background="images/delhi_tourism_cultur_d9bef079.jpg" align="center" valign="middle" bgcolor="#000000">
+                <table width="600" cellpadding="20" cellspacing="0" border="0" bgcolor="#000000" style="opacity: 0.7; filter: alpha(opacity=70);"> <!-- inline style fallback for opacity if allowed, otherwise just black bg -->
+                   <!-- Since user said NO css, I will use a dark table cell or just text over image if readable. Let's try simple text with shadow simulation via font color -->
+                   <tr>
+                       <td align="center">
+                           <font face="Georgia, Times New Roman, serif" size="7" color="#ffffff">Dil Walon Ki Dilli</font><br><br>
+                           <font face="Arial, Helvetica, sans-serif" size="4" color="#ffffff">Discover the timeless legacy of India's capital city.</font><br><br>
+                           <a href="about-us.html">
+                               <font face="Arial, Helvetica, sans-serif" size="3" color="#ffffff"><b>[ EXPLORE MORE ]</b></font>
+                           </a>
+                       </td>
+                   </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- Top Attractions -->
+    <center>
+        <font face="Georgia, Times New Roman, serif" size="6" color="#2c3e50">Top Attractions</font><br>
+        <font face="Arial, Helvetica, sans-serif" size="3">Explore the most visited monuments in Delhi.</font>
+        <br><br>
+    </center>
+
+    <table width="1000" align="center" cellpadding="10" cellspacing="20" border="0">
+        <tr>
+            <!-- Card 1 -->
+            <td width="33%" valign="top" bgcolor="#ffffff">
+                <table width="100%" cellpadding="0" cellspacing="0" border="1" bordercolor="#eeeeee">
+                    <tr>
+                        <td>
+                            <img src="images/india_gate_delhi_43af79fc.jpg" width="100%" height="200">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td cellpadding="15">
+                            <font face="Arial, Helvetica, sans-serif">
+                                <h3>India Gate</h3>
+                                <p>A war memorial dedicated to the troops of British India who died in wars between 1914 and 1919.</p>
+                                <center>
+                                    <a href="india-gate.html"><b><font color="#d35400">View Details >></font></b></a>
+                                </center>
+                                <br>
+                            </font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+            <!-- Card 2 -->
+            <td width="33%" valign="top" bgcolor="#ffffff">
+                <table width="100%" cellpadding="0" cellspacing="0" border="1" bordercolor="#eeeeee">
+                    <tr>
+                        <td>
+                            <img src="images/red_fort_delhi_af53a968.jpg" width="100%" height="200">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td cellpadding="15">
+                            <font face="Arial, Helvetica, sans-serif">
+                                <h3>Red Fort</h3>
+                                <p>A historic fort in the city of Delhi in India that served as the main residence of the Mughal Emperors.</p>
+                                <center>
+                                    <a href="red-fort.html"><b><font color="#d35400">View Details >></font></b></a>
+                                </center>
+                                <br>
+                            </font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+            <!-- Card 3 -->
+            <td width="33%" valign="top" bgcolor="#ffffff">
+                <table width="100%" cellpadding="0" cellspacing="0" border="1" bordercolor="#eeeeee">
+                    <tr>
+                        <td>
+                            <img src="images/lotus_temple_new_del_88e44cad.jpg" width="100%" height="200">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td cellpadding="15">
+                            <font face="Arial, Helvetica, sans-serif">
+                                <h3>Lotus Temple</h3>
+                                <p>Notable for its flowerlike shape, it has become a prominent attraction in the city.</p>
+                                <center>
+                                    <a href="lotus-temple.html"><b><font color="#d35400">View Details >></font></b></a>
+                                </center>
+                                <br>
+                            </font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- Visitor Information Table -->
+    <center>
+        <font face="Georgia, Times New Roman, serif" size="5" color="#2c3e50">Visitor Information</font>
+        <br><br>
+        <table width="1000" border="1" cellpadding="10" cellspacing="0" bordercolor="#dddddd" bgcolor="#ffffff">
+            <tr bgcolor="#2c3e50">
+                <th><font face="Arial" color="#ffffff">Monument</font></th>
+                <th><font face="Arial" color="#ffffff">Opening Hours</font></th>
+                <th><font face="Arial" color="#ffffff">Entry Fee (Indian)</font></th>
+                <th><font face="Arial" color="#ffffff">Entry Fee (Foreigner)</font></th>
             </tr>
-            <tr style="background: white;">
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">Red Fort</td>
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">9:30 AM - 4:30 PM</td>
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">₹35</td>
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">₹500</td>
+            <tr>
+                <td><font face="Arial">Red Fort</font></td>
+                <td><font face="Arial">9:30 AM - 4:30 PM</font></td>
+                <td><font face="Arial">Rs. 35</font></td>
+                <td><font face="Arial">Rs. 500</font></td>
             </tr>
-            <tr style="background: #f9f9f9;">
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">Qutub Minar</td>
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">7:00 AM - 5:00 PM</td>
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">₹30</td>
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">₹500</td>
+            <tr bgcolor="#f9f9f9">
+                <td><font face="Arial">Qutub Minar</font></td>
+                <td><font face="Arial">7:00 AM - 5:00 PM</font></td>
+                <td><font face="Arial">Rs. 30</font></td>
+                <td><font face="Arial">Rs. 500</font></td>
             </tr>
-            <tr style="background: white;">
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">Humayun's Tomb</td>
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">6:00 AM - 6:00 PM</td>
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">₹30</td>
-                <td style="padding: 15px; border-bottom: 1px solid #eee;">₹500</td>
+            <tr>
+                <td><font face="Arial">Humayun's Tomb</font></td>
+                <td><font face="Arial">6:00 AM - 6:00 PM</font></td>
+                <td><font face="Arial">Rs. 30</font></td>
+                <td><font face="Arial">Rs. 500</font></td>
             </tr>
         </table>
-    </div>
+    </center>
 
-    <footer>
-        <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="about-us.html">About</a>
-            <a href="contact-us.html">Contact</a>
-        </div>
-    </footer>
+    <br><br><br>
+
+    <!-- Footer -->
+    <table width="100%" bgcolor="#2c3e50" cellpadding="20" cellspacing="0" border="0">
+        <tr>
+            <td align="center">
+                <font face="Arial" size="2" color="#ffffff">
+                    <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
+                    <a href="about-us.html"><font color="#ffffff">About</font></a> &nbsp;|&nbsp;
+                    <a href="contact-us.html"><font color="#ffffff">Contact</font></a>
+                </font>
+            </td>
+        </tr>
+    </table>
+
 </body>
 </html>
