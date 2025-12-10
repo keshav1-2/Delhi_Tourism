@@ -1,99 +1,100 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us - Delhi Tourism</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+        :root { --primary: #e67e22; --secondary: #2c3e50; --light: #ecf0f1; --dark: #0f1c2e; --glass: rgba(255, 255, 255, 0.05); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--dark); color: var(--light); overflow-x: hidden; }
+
+        nav { position: fixed; top: 0; width: 100%; padding: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: center; background: rgba(15, 28, 46, 0.9); backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .nav-links a { color: var(--light); text-decoration: none; margin-left: 2rem; transition: color 0.3s; }
+        
+        .hero { height: 40vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(to bottom, rgba(15,28,46,0.8), var(--dark)), url('images/delhi_tourism_cultur_d9bef079.jpg'); background-size: cover; background-position: center; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; color: var(--primary); }
+
+        .container { max-width: 900px; margin: 4rem auto; padding: 0 2rem; }
+        
+        .contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 3rem; }
+        
+        .contact-info { background: var(--glass); padding: 2rem; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); }
+        .info-item { display: flex; align-items: center; margin-bottom: 2rem; }
+        .info-icon { width: 50px; height: 50px; background: rgba(230, 126, 34, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary); font-size: 1.2rem; margin-right: 1rem; }
+        
+        .contact-form { background: var(--glass); padding: 2.5rem; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(5px); }
+        .form-group { margin-bottom: 1.5rem; }
+        label { display: block; margin-bottom: 0.5rem; color: #bdc3c7; font-size: 0.9rem; }
+        input, textarea { width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; color: white; font-family: inherit; transition: all 0.3s; }
+        input:focus, textarea:focus { outline: none; border-color: var(--primary); background: rgba(255,255,255,0.1); }
+        
+        .submit-btn { width: 100%; padding: 1rem; background: var(--primary); color: white; border: none; border-radius: 10px; font-weight: 600; cursor: pointer; transition: transform 0.3s, box-shadow 0.3s; font-size: 1rem; }
+        .submit-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(230, 126, 34, 0.3); }
+
+        @media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
+    </style>
 </head>
-<body bgcolor="#f5f6fa" text="#2d3436" link="#d35400" vlink="#2c3e50" alink="#e67e22" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<body>
+    <nav>
+        <a href="index.html" class="logo">DELHI<span style="color:white">TOURISM</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about-us.html">About</a>
+        </div>
+    </nav>
 
-    <!-- Header Navigation -->
-    <table width="100%" bgcolor="#d35400" cellpadding="15" cellspacing="0" border="0">
-        <tr>
-            <td align="center">
-                <font face="Arial, Helvetica, sans-serif" size="3">
-                    <b>
-                        <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
-                        <a href="akshardham.html"><font color="#ffffff">Akshardham</font></a> &nbsp;|&nbsp;
-                        <a href="lotus-temple.html"><font color="#ffffff">Lotus Temple</font></a> &nbsp;|&nbsp;
-                        <a href="humayun-tomb.html"><font color="#ffffff">Humayun's Tomb</font></a> &nbsp;|&nbsp;
-                        <a href="old-fort.html"><font color="#ffffff">Old Fort</font></a> &nbsp;|&nbsp;
-                        <a href="india-gate.html"><font color="#ffffff">India Gate</font></a> &nbsp;|&nbsp;
-                        <a href="red-fort.html"><font color="#ffffff">Red Fort</font></a> &nbsp;|&nbsp;
-                        <a href="connaught-place.html"><font color="#ffffff">Connaught Place</font></a> &nbsp;|&nbsp;
-                        <a href="about-us.html"><font color="#ffffff">About Us</font></a> &nbsp;|&nbsp;
-                        <a href="contact-us.html"><font color="#ffffff"><u>Contact Us</u></font></a>
-                    </b>
-                </font>
-            </td>
-        </tr>
-    </table>
+    <div class="hero">
+        <h1>Get in Touch</h1>
+    </div>
 
-    <!-- Hero Section -->
-    <table width="100%" height="250" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-            <td background="images/delhi_tourism_cultur_d9bef079.jpg" align="center" valign="middle" bgcolor="#000000">
-                <font face="Georgia, Times New Roman, serif" size="7" color="#ffffff">Contact Us</font><br>
-                <font face="Arial, Helvetica, sans-serif" size="4" color="#ffffff">We'd love to hear from you.</font>
-            </td>
-        </tr>
-    </table>
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h3>Our Office</h3>
+                        <p style="color:#bdc3c7; font-size:0.9rem">Connaught Place, New Delhi</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <h3>Phone</h3>
+                        <p style="color:#bdc3c7; font-size:0.9rem">+91-11-2336-5358</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h3>Email</h3>
+                        <p style="color:#bdc3c7; font-size:0.9rem">info@delhitourism.gov.in</p>
+                    </div>
+                </div>
+            </div>
 
-    <br><br>
-
-    <!-- Content -->
-    <table width="600" align="center" cellpadding="30" cellspacing="0" border="1" bordercolor="#dddddd" bgcolor="#ffffff">
-        <tr>
-            <td>
-                <form action="#">
-                    <table width="100%" cellpadding="10" cellspacing="0" border="0">
-                        <tr>
-                            <td>
-                                <font face="Arial, Helvetica, sans-serif" size="3" color="#2c3e50"><b>Full Name:</b></font><br>
-                                <input type="text" name="name" size="40">
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <font face="Arial, Helvetica, sans-serif" size="3" color="#2c3e50"><b>Email Address:</b></font><br>
-                                <input type="text" name="email" size="40">
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <font face="Arial, Helvetica, sans-serif" size="3" color="#2c3e50"><b>Subject:</b></font><br>
-                                <input type="text" name="subject" size="40">
-                            </td>
-                        </tr>
-                        <tr>
-                            <td>
-                                <font face="Arial, Helvetica, sans-serif" size="3" color="#2c3e50"><b>Message:</b></font><br>
-                                <textarea name="message" rows="6" cols="40"></textarea>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td align="center">
-                                <input type="submit" value="Send Message">
-                            </td>
-                        </tr>
-                    </table>
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="5" placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
                 </form>
-            </td>
-        </tr>
-    </table>
-
-    <br><br>
-
-    <!-- Footer -->
-    <table width="100%" bgcolor="#2c3e50" cellpadding="20" cellspacing="0" border="0">
-        <tr>
-            <td align="center">
-                 <font face="Arial" size="2" color="#ffffff">
-                    <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
-                    <a href="about-us.html"><font color="#ffffff">About</font></a> &nbsp;|&nbsp;
-                    <a href="contact-us.html"><font color="#ffffff">Contact</font></a>
-                </font>
-            </td>
-        </tr>
-    </table>
-
+            </div>
+        </div>
+    </div>
 </body>
 </html>

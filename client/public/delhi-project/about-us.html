@@ -1,104 +1,79 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us - Delhi Tourism</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+        :root { --primary: #e67e22; --secondary: #2c3e50; --light: #ecf0f1; --dark: #0f1c2e; --glass: rgba(255, 255, 255, 0.05); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--dark); color: var(--light); overflow-x: hidden; }
+
+        nav { position: fixed; top: 0; width: 100%; padding: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: center; background: rgba(15, 28, 46, 0.9); backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .nav-links a { color: var(--light); text-decoration: none; margin-left: 2rem; transition: color 0.3s; }
+        
+        .hero { height: 50vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(to bottom, rgba(15,28,46,0.8), var(--dark)), url('images/delhi_tourism_cultur_d9bef079.jpg'); background-size: cover; background-position: center; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 4rem; color: var(--primary); text-align: center; }
+        
+        .container { max-width: 1000px; margin: 4rem auto; padding: 0 2rem; }
+        .about-card { background: var(--glass); padding: 3rem; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); margin-bottom: 3rem; transition: transform 0.3s; }
+        .about-card:hover { transform: translateY(-5px); background: rgba(255,255,255,0.08); }
+        
+        h2 { font-family: 'Playfair Display', serif; color: white; margin-bottom: 1.5rem; font-size: 2rem; }
+        p { color: #bdc3c7; line-height: 1.8; margin-bottom: 1rem; }
+        
+        .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 4rem; text-align: center; }
+        .stat-item h3 { font-size: 3rem; color: var(--primary); margin-bottom: 0.5rem; }
+        .stat-item p { font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase; }
+
+        @media (max-width: 768px) { .stats-grid { grid-template-columns: 1fr 1fr; } .hero h1 { font-size: 3rem; } }
+    </style>
 </head>
-<body bgcolor="#f5f6fa" text="#2d3436" link="#d35400" vlink="#2c3e50" alink="#e67e22" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<body>
+    <nav>
+        <a href="index.html" class="logo">DELHI<span style="color:white">TOURISM</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="contact-us.html">Contact</a>
+        </div>
+    </nav>
 
-    <!-- Header Navigation -->
-    <table width="100%" bgcolor="#d35400" cellpadding="15" cellspacing="0" border="0">
-        <tr>
-            <td align="center">
-                <font face="Arial, Helvetica, sans-serif" size="3">
-                    <b>
-                        <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
-                        <a href="akshardham.html"><font color="#ffffff">Akshardham</font></a> &nbsp;|&nbsp;
-                        <a href="lotus-temple.html"><font color="#ffffff">Lotus Temple</font></a> &nbsp;|&nbsp;
-                        <a href="humayun-tomb.html"><font color="#ffffff">Humayun's Tomb</font></a> &nbsp;|&nbsp;
-                        <a href="old-fort.html"><font color="#ffffff">Old Fort</font></a> &nbsp;|&nbsp;
-                        <a href="india-gate.html"><font color="#ffffff">India Gate</font></a> &nbsp;|&nbsp;
-                        <a href="red-fort.html"><font color="#ffffff">Red Fort</font></a> &nbsp;|&nbsp;
-                        <a href="connaught-place.html"><font color="#ffffff">Connaught Place</font></a> &nbsp;|&nbsp;
-                        <a href="about-us.html"><font color="#ffffff"><u>About Us</u></font></a> &nbsp;|&nbsp;
-                        <a href="contact-us.html"><font color="#ffffff">Contact Us</font></a>
-                    </b>
-                </font>
-            </td>
-        </tr>
-    </table>
+    <div class="hero">
+        <h1>About Us</h1>
+    </div>
 
-    <!-- Hero Section -->
-    <table width="100%" height="250" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-            <td background="images/delhi_tourism_cultur_d9bef079.jpg" align="center" valign="middle" bgcolor="#000000">
-                <font face="Georgia, Times New Roman, serif" size="7" color="#ffffff">About Delhi Tourism</font><br>
-                <font face="Arial, Helvetica, sans-serif" size="4" color="#ffffff">Connecting you to the heart of India.</font>
-            </td>
-        </tr>
-    </table>
+    <div class="container">
+        <div class="about-card">
+            <h2>Our Mission</h2>
+            <p>Delhi Tourism was established with the goal of promoting tourism in the National Capital Territory of Delhi. We aim to provide visitors with a seamless and enriching experience as they explore the city's historical monuments, vibrant markets, and diverse culture.</p>
+        </div>
 
-    <br><br>
+        <div class="about-card">
+            <h2>Why Choose Us?</h2>
+            <p>We are the official tourism guides for the capital city, offering authentic experiences, curated itineraries, and 24/7 support for all travelers. From heritage walks to culinary tours, we bring you the best of Delhi.</p>
+        </div>
 
-    <!-- Content -->
-    <table width="800" align="center" cellpadding="20" cellspacing="0" border="1" bordercolor="#dddddd" bgcolor="#ffffff">
-        <tr>
-            <td>
-                <font face="Georgia, Times New Roman, serif" size="5" color="#d35400">Our Mission</font>
-                <br><br>
-                <font face="Arial, Helvetica, sans-serif" size="3">
-                    <p align="justify">Delhi Tourism was established with the goal of promoting tourism in the National Capital Territory of Delhi. We aim to provide visitors with a seamless and enriching experience as they explore the city's historical monuments, vibrant markets, and diverse culture.</p>
-                </font>
-                
-                <br>
-                <font face="Arial, Helvetica, sans-serif" size="4" color="#2c3e50"><b>Why Choose Us?</b></font>
-                <ul type="square">
-                    <li><font face="Arial, Helvetica, sans-serif" size="3">Official tourism information and guides.</font></li>
-                    <li><font face="Arial, Helvetica, sans-serif" size="3">Curated tours and itineraries for all travelers.</font></li>
-                    <li><font face="Arial, Helvetica, sans-serif" size="3">Support for sustainable and responsible tourism.</font></li>
-                    <li><font face="Arial, Helvetica, sans-serif" size="3">24/7 assistance for international and domestic tourists.</font></li>
-                </ul>
-
-                <br>
-                <font face="Arial, Helvetica, sans-serif" size="4" color="#2c3e50"><b>Our Vision</b></font>
-                <br><br>
-                <font face="Arial, Helvetica, sans-serif" size="3">
-                    To make Delhi a world-class destination for history, culture, and modernity, welcoming millions of visitors each year with warmth and hospitality.
-                </font>
-            </td>
-        </tr>
-    </table>
-
-    <br><br>
-
-    <!-- Team Section (New) -->
-    <table width="800" align="center" cellpadding="15" cellspacing="0" border="0" bgcolor="#e8f4f8">
-        <tr>
-            <td align="center">
-                <font face="Arial, Helvetica, sans-serif" color="#2c3e50">
-                    <h3>Our Office</h3>
-                    <p>Delhi Tourism & Transportation Development Corporation<br>
-                    123, Heritage Lane, Connaught Place,<br>
-                    New Delhi - 110001</p>
-                    <p><b>Helpline:</b> +91-11-2336-5358</p>
-                </font>
-            </td>
-        </tr>
-    </table>
-
-    <br><br>
-
-    <!-- Footer -->
-    <table width="100%" bgcolor="#2c3e50" cellpadding="20" cellspacing="0" border="0">
-        <tr>
-            <td align="center">
-                 <font face="Arial" size="2" color="#ffffff">
-                    <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
-                    <a href="about-us.html"><font color="#ffffff">About</font></a> &nbsp;|&nbsp;
-                    <a href="contact-us.html"><font color="#ffffff">Contact</font></a>
-                </font>
-            </td>
-        </tr>
-    </table>
-
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>40+</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item">
+                <h3>10M+</h3>
+                <p>Happy Tourists</p>
+            </div>
+            <div class="stat-item">
+                <h3>500+</h3>
+                <p>Guided Tours</p>
+            </div>
+            <div class="stat-item">
+                <h3>24/7</h3>
+                <p>Support</p>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

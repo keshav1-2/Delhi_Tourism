@@ -1,207 +1,617 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Delhi Tourism - Welcome</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delhi Tourism - The Heart of Incredible India</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+        :root {
+            --primary: #e67e22;
+            --secondary: #2c3e50;
+            --accent: #d35400;
+            --light: #ecf0f1;
+            --dark: #2d3436;
+            --glass: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0f1c2e;
+            color: var(--light);
+            overflow-x: hidden;
+        }
+
+        /* Animated Background */
+        .bg-animation {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(45deg, #0f1c2e, #1a2a40, #2c3e50);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(15, 28, 46, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--glass-border);
+            transition: all 0.3s ease;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 500;
+            position: relative;
+            padding-bottom: 5px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.6;
+            filter: brightness(0.7);
+            transform: scale(1.1);
+            animation: zoomOut 20s infinite alternate;
+        }
+
+        @keyframes zoomOut {
+            from { transform: scale(1.1); }
+            to { transform: scale(1); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #e67e22, #f1c40f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards 0.5s;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            letter-spacing: 2px;
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards 0.8s;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards 1.1s;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background: var(--primary);
+            z-index: -1;
+            transition: width 0.3s;
+        }
+
+        .btn:hover {
+            color: white;
+            box-shadow: 0 0 20px rgba(230, 126, 34, 0.5);
+        }
+
+        .btn:hover::before {
+            width: 100%;
+        }
+
+        /* Marquee */
+        .marquee-container {
+            background: var(--primary);
+            color: white;
+            padding: 0.8rem 0;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .marquee-content {
+            white-space: nowrap;
+            overflow: hidden;
+            display: inline-block;
+            animation: marquee 20s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% { transform: translate(100%, 0); }
+            100% { transform: translate(-100%, 0); }
+        }
+
+        /* Grid Layout */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 3rem;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            margin: 10px auto 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(5px);
+            transition: all 0.4s ease;
+            position: relative;
+            group: card;
+        }
+
+        .card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            border-color: var(--primary);
+        }
+
+        .card-img-wrapper {
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .card:hover .card-img {
+            transform: scale(1.1);
+        }
+
+        .card-content {
+            padding: 2rem;
+        }
+
+        .card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .card p {
+            color: #bdc3c7;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-link {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: gap 0.3s;
+        }
+
+        .card-link:hover {
+            color: var(--primary);
+            gap: 1rem;
+        }
+
+        /* Stats Section */
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 4rem;
+            gap: 2rem;
+        }
+
+        .stat-box {
+            background: rgba(230, 126, 34, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(230, 126, 34, 0.3);
+            flex: 1;
+            min-width: 200px;
+            transition: transform 0.3s;
+        }
+
+        .stat-box:hover {
+            transform: scale(1.05);
+            background: rgba(230, 126, 34, 0.2);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Table Styles */
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .info-table th, .info-table td {
+            padding: 1.2rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .info-table th {
+            background: rgba(230, 126, 34, 0.2);
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .info-table tr:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        /* Footer */
+        footer {
+            background: #0a1320;
+            padding: 4rem 2rem;
+            margin-top: 4rem;
+            text-align: center;
+            border-top: 1px solid var(--glass-border);
+        }
+
+        .footer-links {
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: #bdc3c7;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            transition: color 0.3s;
+            font-size: 1.1rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .social-icons a {
+            color: var(--light);
+            font-size: 1.5rem;
+            margin: 0 10px;
+            transition: transform 0.3s, color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 { font-size: 3rem; }
+            .nav-links { display: none; } /* Add hamburger menu logic if needed */
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
 </head>
-<body bgcolor="#f5f6fa" text="#2d3436" link="#d35400" vlink="#2c3e50" alink="#e67e22" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<body>
+    <div class="bg-animation"></div>
 
-    <!-- Marquee -->
-    <table width="100%" bgcolor="#2c3e50" cellpadding="8" cellspacing="0" border="0">
-        <tr>
-            <td>
-                <font face="Arial, Helvetica, sans-serif" color="#ffffff" size="2">
-                    <marquee scrollamount="5">Welcome to Delhi Tourism - Explore the Heart of India - Experience the Rich Culture and Heritage - Book your tours today! - COVID-19 Guidelines: Wear masks and maintain social distance.</marquee>
-                </font>
-            </td>
-        </tr>
-    </table>
+    <nav>
+        <a href="index.html" class="logo">DELHI<span style="color:white">TOURISM</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="akshardham.html">Akshardham</a>
+            <a href="lotus-temple.html">Lotus Temple</a>
+            <a href="india-gate.html">India Gate</a>
+            <a href="contact-us.html">Contact</a>
+        </div>
+    </nav>
 
-    <!-- Header Navigation -->
-    <table width="100%" background="images/delhi_tourism_cultur_d9bef079.jpg" bgcolor="#d35400" cellpadding="15" cellspacing="0" border="0">
-        <tr>
-            <td align="center">
-                <font face="Arial, Helvetica, sans-serif" size="3">
-                    <b>
-                        <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
-                        <a href="akshardham.html"><font color="#ffffff">Akshardham</font></a> &nbsp;|&nbsp;
-                        <a href="lotus-temple.html"><font color="#ffffff">Lotus Temple</font></a> &nbsp;|&nbsp;
-                        <a href="humayun-tomb.html"><font color="#ffffff">Humayun's Tomb</font></a> &nbsp;|&nbsp;
-                        <a href="old-fort.html"><font color="#ffffff">Old Fort</font></a> &nbsp;|&nbsp;
-                        <a href="india-gate.html"><font color="#ffffff">India Gate</font></a> &nbsp;|&nbsp;
-                        <a href="red-fort.html"><font color="#ffffff">Red Fort</font></a> &nbsp;|&nbsp;
-                        <a href="connaught-place.html"><font color="#ffffff">Connaught Place</font></a> &nbsp;|&nbsp;
-                        <a href="about-us.html"><font color="#ffffff">About Us</font></a> &nbsp;|&nbsp;
-                        <a href="contact-us.html"><font color="#ffffff">Contact Us</font></a>
-                    </b>
-                </font>
-            </td>
-        </tr>
-    </table>
+    <header>
+        <img src="images/delhi_tourism_cultur_d9bef079.jpg" class="hero-bg" alt="Delhi Culture">
+        <div class="hero-content">
+            <h1>Dil Walon Ki Dilli</h1>
+            <p class="subtitle">Experience the magic where history meets modernity</p>
+            <a href="#explore" class="btn">Start Your Journey</a>
+        </div>
+    </header>
 
-    <!-- Hero Section -->
-    <table width="100%" height="400" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-            <td background="images/delhi_tourism_cultur_d9bef079.jpg" align="center" valign="middle" bgcolor="#000000">
-                <table width="600" cellpadding="20" cellspacing="0" border="0" bgcolor="#000000" style="opacity: 0.7; filter: alpha(opacity=70);"> 
-                   <tr>
-                       <td align="center">
-                           <font face="Georgia, Times New Roman, serif" size="7" color="#ffffff">Dil Walon Ki Dilli</font><br><br>
-                           <font face="Arial, Helvetica, sans-serif" size="4" color="#ffffff">Discover the timeless legacy of India's capital city.</font><br><br>
-                           <a href="about-us.html">
-                               <font face="Arial, Helvetica, sans-serif" size="3" color="#ffffff"><b>[ EXPLORE MORE ]</b></font>
-                           </a>
-                       </td>
-                   </tr>
-                </table>
-            </td>
-        </tr>
-    </table>
+    <div class="marquee-container">
+        <div class="marquee-content">
+            ✨ Welcome to Delhi Tourism • Explore Heritage Sites • Experience Rich Culture • Taste Authentic Cuisine • Book Your Tours Today • COVID-19 Safe Guidelines • ✨
+        </div>
+    </div>
 
-    <br><br>
+    <div class="container" id="explore">
+        <div class="stats">
+            <div class="stat-box">
+                <span class="stat-number">3000+</span>
+                <span>Years of History</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number">174</span>
+                <span>Monuments</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number">3</span>
+                <span>UNESCO Sites</span>
+            </div>
+        </div>
+    </div>
 
-    <!-- Did You Know Section (New Div/Table) -->
-    <table width="1000" align="center" bgcolor="#fff3cd" cellpadding="20" cellspacing="0" border="1" bordercolor="#ffeeba">
-        <tr>
-            <td align="center">
-                <font face="Arial, Helvetica, sans-serif" color="#856404" size="4">
-                    <b>Did You Know?</b>
-                </font>
-                <br><br>
-                <font face="Arial, Helvetica, sans-serif" color="#856404" size="3">
-                    Delhi has been continuously inhabited since the 6th century BC. Through most of its history, Delhi has served as a capital of various kingdoms and empires. It has been captured, ransacked and rebuilt several times, particularly during the medieval period, and modern Delhi is a cluster of a number of cities spread across the metropolitan region.
-                </font>
-            </td>
-        </tr>
-    </table>
-
-    <br><br>
-
-    <!-- Top Attractions -->
-    <center>
-        <font face="Georgia, Times New Roman, serif" size="6" color="#2c3e50">Top Attractions</font><br>
-        <font face="Arial, Helvetica, sans-serif" size="3">Explore the most visited monuments in Delhi.</font>
-        <br><br>
-    </center>
-
-    <table width="1000" align="center" cellpadding="10" cellspacing="20" border="0">
-        <tr>
+    <div class="container">
+        <h2 class="section-title">Iconic Destinations</h2>
+        <div class="grid">
             <!-- Card 1 -->
-            <td width="33%" valign="top" bgcolor="#ffffff">
-                <table width="100%" cellpadding="0" cellspacing="0" border="1" bordercolor="#eeeeee">
-                    <tr>
-                        <td>
-                            <img src="images/india_gate_delhi_43af79fc.jpg" width="100%" height="200">
-                        </td>
-                    </tr>
-                    <tr>
-                        <td cellpadding="15">
-                            <font face="Arial, Helvetica, sans-serif">
-                                <h3>India Gate</h3>
-                                <p>A war memorial dedicated to the troops of British India who died in wars between 1914 and 1919.</p>
-                                <center>
-                                    <a href="india-gate.html"><b><font color="#d35400">View Details >></font></b></a>
-                                </center>
-                                <br>
-                            </font>
-                        </td>
-                    </tr>
-                </table>
-            </td>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="images/india_gate_delhi_43af79fc.jpg" class="card-img" alt="India Gate">
+                </div>
+                <div class="card-content">
+                    <h3>India Gate</h3>
+                    <p>A majestic war memorial that stands as a tribute to the brave soldiers. Beautifully lit at night, it's the heart of New Delhi.</p>
+                    <a href="india-gate.html" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
             <!-- Card 2 -->
-            <td width="33%" valign="top" bgcolor="#ffffff">
-                <table width="100%" cellpadding="0" cellspacing="0" border="1" bordercolor="#eeeeee">
-                    <tr>
-                        <td>
-                            <img src="images/red_fort_delhi_af53a968.jpg" width="100%" height="200">
-                        </td>
-                    </tr>
-                    <tr>
-                        <td cellpadding="15">
-                            <font face="Arial, Helvetica, sans-serif">
-                                <h3>Red Fort</h3>
-                                <p>A historic fort in the city of Delhi in India that served as the main residence of the Mughal Emperors.</p>
-                                <center>
-                                    <a href="red-fort.html"><b><font color="#d35400">View Details >></font></b></a>
-                                </center>
-                                <br>
-                            </font>
-                        </td>
-                    </tr>
-                </table>
-            </td>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="images/red_fort_delhi_af53a968.jpg" class="card-img" alt="Red Fort">
+                </div>
+                <div class="card-content">
+                    <h3>Red Fort</h3>
+                    <p>The red sandstone marvel that served as the residence of Mughal Emperors. Witness the spectacular light and sound show.</p>
+                    <a href="red-fort.html" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
             <!-- Card 3 -->
-            <td width="33%" valign="top" bgcolor="#ffffff">
-                <table width="100%" cellpadding="0" cellspacing="0" border="1" bordercolor="#eeeeee">
-                    <tr>
-                        <td>
-                            <img src="images/lotus_temple_new_del_88e44cad.jpg" width="100%" height="200">
-                        </td>
-                    </tr>
-                    <tr>
-                        <td cellpadding="15">
-                            <font face="Arial, Helvetica, sans-serif">
-                                <h3>Lotus Temple</h3>
-                                <p>Notable for its flowerlike shape, it has become a prominent attraction in the city.</p>
-                                <center>
-                                    <a href="lotus-temple.html"><b><font color="#d35400">View Details >></font></b></a>
-                                </center>
-                                <br>
-                            </font>
-                        </td>
-                    </tr>
-                </table>
-            </td>
-        </tr>
-    </table>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="images/lotus_temple_new_del_88e44cad.jpg" class="card-img" alt="Lotus Temple">
+                </div>
+                <div class="card-content">
+                    <h3>Lotus Temple</h3>
+                    <p>An architectural masterpiece shaped like a lotus flower. A Baháʼí House of Worship open to all, offering peace and tranquility.</p>
+                    <a href="lotus-temple.html" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+             <!-- Card 4 -->
+             <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="images/akshardham_temple_ne_6631719a.jpg" class="card-img" alt="Akshardham">
+                </div>
+                <div class="card-content">
+                    <h3>Akshardham</h3>
+                    <p>A spiritual-cultural campus displaying millennia of traditional Hindu culture, spirituality, and architecture.</p>
+                    <a href="akshardham.html" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+             <!-- Card 5 -->
+             <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="images/humayun_tomb_delhi_3aada56a.jpg" class="card-img" alt="Humayun Tomb">
+                </div>
+                <div class="card-content">
+                    <h3>Humayun's Tomb</h3>
+                    <p>The first garden-tomb on the Indian subcontinent, an early example of Mughal architecture and a UNESCO World Heritage Site.</p>
+                    <a href="humayun-tomb.html" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+             <!-- Card 6 -->
+             <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="images/connaught_place_delh_17dbd48c.jpg" class="card-img" alt="Connaught Place">
+                </div>
+                <div class="card-content">
+                    <h3>Connaught Place</h3>
+                    <p>The commercial hub of the city, famous for its Georgian-style architecture, shopping, dining, and vibrant nightlife.</p>
+                    <a href="connaught-place.html" class="card-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
 
-    <br><br>
-
-    <!-- Visitor Information Table -->
-    <center>
-        <font face="Georgia, Times New Roman, serif" size="5" color="#2c3e50">Visitor Information Overview</font>
-        <br><br>
-        <table width="1000" border="1" cellpadding="10" cellspacing="0" bordercolor="#dddddd" bgcolor="#ffffff">
-            <tr bgcolor="#2c3e50">
-                <th><font face="Arial" color="#ffffff">Monument</font></th>
-                <th><font face="Arial" color="#ffffff">Opening Hours</font></th>
-                <th><font face="Arial" color="#ffffff">Entry Fee (Indian)</font></th>
-                <th><font face="Arial" color="#ffffff">Entry Fee (Foreigner)</font></th>
-            </tr>
-            <tr>
-                <td><font face="Arial">Red Fort</font></td>
-                <td><font face="Arial">9:30 AM - 4:30 PM (Closed Mon)</font></td>
-                <td><font face="Arial">Rs. 35</font></td>
-                <td><font face="Arial">Rs. 500</font></td>
-            </tr>
-            <tr bgcolor="#f9f9f9">
-                <td><font face="Arial">Qutub Minar</font></td>
-                <td><font face="Arial">7:00 AM - 5:00 PM</font></td>
-                <td><font face="Arial">Rs. 30</font></td>
-                <td><font face="Arial">Rs. 500</font></td>
-            </tr>
-            <tr>
-                <td><font face="Arial">Humayun's Tomb</font></td>
-                <td><font face="Arial">6:00 AM - 6:00 PM</font></td>
-                <td><font face="Arial">Rs. 30</font></td>
-                <td><font face="Arial">Rs. 500</font></td>
-            </tr>
+    <div class="container">
+        <h2 class="section-title">Quick Information</h2>
+        <table class="info-table">
+            <thead>
+                <tr>
+                    <th>Monument</th>
+                    <th>Opening Hours</th>
+                    <th>Entry Fee (INR)</th>
+                    <th>Best Time to Visit</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Red Fort</td>
+                    <td>9:30 AM - 4:30 PM (Mon Closed)</td>
+                    <td>₹35</td>
+                    <td>Evening (Light Show)</td>
+                </tr>
+                <tr>
+                    <td>Qutub Minar</td>
+                    <td>7:00 AM - 5:00 PM</td>
+                    <td>₹30</td>
+                    <td>Early Morning</td>
+                </tr>
+                <tr>
+                    <td>Humayun's Tomb</td>
+                    <td>6:00 AM - 6:00 PM</td>
+                    <td>₹30</td>
+                    <td>Sunset</td>
+                </tr>
+                <tr>
+                    <td>Lotus Temple</td>
+                    <td>9:00 AM - 5:30 PM (Mon Closed)</td>
+                    <td>Free</td>
+                    <td>Morning</td>
+                </tr>
+            </tbody>
         </table>
-    </center>
+    </div>
 
-    <br><br><br>
-
-    <!-- Footer -->
-    <table width="100%" bgcolor="#2c3e50" cellpadding="20" cellspacing="0" border="0">
-        <tr>
-            <td align="center">
-                <font face="Arial" size="2" color="#ffffff">
-                    <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
-                    <a href="about-us.html"><font color="#ffffff">About</font></a> &nbsp;|&nbsp;
-                    <a href="contact-us.html"><font color="#ffffff">Contact</font></a>
-                </font>
-            </td>
-        </tr>
-    </table>
-
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about-us.html">About</a>
+            <a href="contact-us.html">Contact</a>
+        </div>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p style="margin-top: 2rem; color: #7f8c8d; font-size: 0.9rem;">Designed with ❤️ for Delhi</p>
+    </footer>
 </body>
 </html>

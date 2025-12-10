@@ -1,149 +1,112 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Connaught Place - Delhi Tourism</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+        :root { --primary: #e67e22; --secondary: #2c3e50; --light: #ecf0f1; --dark: #0f1c2e; --glass: rgba(255, 255, 255, 0.05); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--dark); color: var(--light); overflow-x: hidden; }
+        
+        nav { position: fixed; top: 0; width: 100%; padding: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: center; background: rgba(15, 28, 46, 0.9); backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .nav-links a { color: var(--light); text-decoration: none; margin-left: 2rem; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary); }
+
+        .hero { height: 60vh; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .hero img { position: absolute; width: 100%; height: 100%; object-fit: cover; opacity: 0.5; animation: zoom 20s infinite alternate; }
+        @keyframes zoom { from { transform: scale(1); } to { transform: scale(1.1); } }
+        .hero h1 { position: relative; z-index: 1; font-family: 'Playfair Display', serif; font-size: 4rem; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); background: linear-gradient(to right, #e67e22, #f1c40f); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 4rem 2rem; }
+        .content-box { background: var(--glass); padding: 3rem; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(5px); margin-bottom: 3rem; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        h2 { font-family: 'Playfair Display', serif; color: var(--primary); font-size: 2.5rem; margin-bottom: 1.5rem; }
+        p { line-height: 1.8; margin-bottom: 1.5rem; color: #bdc3c7; font-size: 1.1rem; }
+
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .feature-card { background: rgba(230, 126, 34, 0.1); padding: 2rem; border-radius: 15px; border: 1px solid rgba(230, 126, 34, 0.2); transition: transform 0.3s; }
+        .feature-card:hover { transform: translateY(-10px); background: rgba(230, 126, 34, 0.15); }
+        .feature-icon { font-size: 2rem; color: var(--primary); margin-bottom: 1rem; }
+        .feature-title { font-size: 1.3rem; font-weight: 600; margin-bottom: 0.5rem; color: white; }
+
+        .media-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
+        .media-box { background: #000; border-radius: 15px; overflow: hidden; position: relative; aspect-ratio: 16/9; box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+        .media-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(0,0,0,0.4); transition: background 0.3s; cursor: pointer; }
+        .media-overlay:hover { background: rgba(0,0,0,0.2); }
+        .play-btn { width: 60px; height: 60px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5rem; margin-bottom: 1rem; animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(230, 126, 34, 0.7); } 70% { box-shadow: 0 0 0 15px rgba(230, 126, 34, 0); } 100% { box-shadow: 0 0 0 0 rgba(230, 126, 34, 0); } }
+
+        footer { text-align: center; padding: 3rem; background: #080f18; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 4rem; }
+        .back-btn { display: inline-block; margin-top: 2rem; padding: 0.8rem 2rem; border: 1px solid var(--primary); color: var(--primary); border-radius: 50px; text-decoration: none; transition: all 0.3s; }
+        .back-btn:hover { background: var(--primary); color: white; }
+    </style>
 </head>
-<body bgcolor="#f5f6fa" text="#2d3436" link="#d35400" vlink="#2c3e50" alink="#e67e22" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<body>
+    <nav>
+        <a href="index.html" class="logo">DELHI<span style="color:white">TOURISM</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="akshardham.html">Akshardham</a>
+            <a href="contact-us.html">Contact</a>
+        </div>
+    </nav>
 
-    <!-- Header Navigation -->
-    <table width="100%" bgcolor="#d35400" cellpadding="15" cellspacing="0" border="0">
-        <tr>
-            <td align="center">
-                <font face="Arial, Helvetica, sans-serif" size="3">
-                    <b>
-                        <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
-                        <a href="akshardham.html"><font color="#ffffff">Akshardham</font></a> &nbsp;|&nbsp;
-                        <a href="lotus-temple.html"><font color="#ffffff">Lotus Temple</font></a> &nbsp;|&nbsp;
-                        <a href="humayun-tomb.html"><font color="#ffffff">Humayun's Tomb</font></a> &nbsp;|&nbsp;
-                        <a href="old-fort.html"><font color="#ffffff">Old Fort</font></a> &nbsp;|&nbsp;
-                        <a href="india-gate.html"><font color="#ffffff">India Gate</font></a> &nbsp;|&nbsp;
-                        <a href="red-fort.html"><font color="#ffffff">Red Fort</font></a> &nbsp;|&nbsp;
-                        <a href="connaught-place.html"><font color="#ffffff"><u>Connaught Place</u></font></a> &nbsp;|&nbsp;
-                        <a href="about-us.html"><font color="#ffffff">About Us</font></a> &nbsp;|&nbsp;
-                        <a href="contact-us.html"><font color="#ffffff">Contact Us</font></a>
-                    </b>
-                </font>
-            </td>
-        </tr>
-    </table>
+    <div class="hero">
+        <img src="images/connaught_place_delh_17dbd48c.jpg" alt="Connaught Place">
+        <h1>Connaught Place</h1>
+    </div>
 
-    <!-- Hero Section -->
-    <table width="100%" height="300" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-            <td background="images/connaught_place_delh_17dbd48c.jpg" align="center" valign="middle" bgcolor="#000000">
-                <font face="Georgia, Times New Roman, serif" size="7" color="#ffffff">Connaught Place</font><br>
-                <font face="Arial, Helvetica, sans-serif" size="4" color="#ffffff">The commercial and financial hub of Delhi.</font>
-            </td>
-        </tr>
-    </table>
+    <div class="container">
+        <div class="content-box">
+            <h2>Shopping & Culture</h2>
+            <p>Connaught Place, often abbreviated as CP, is one of the main financial, commercial and business centres in New Delhi. It was developed as a showpiece of Lutyens' Delhi with a prominent Central Business District. It is famous for its Georgian-style architecture.</p>
+            <p>From high-end brands to street shopping at Janpath, and fine dining to local chaat, CP offers a complete experience of Delhi's urban life.</p>
+        </div>
 
-    <br><br>
+        <div class="features">
+            <div class="feature-card">
+                <i class="fas fa-shopping-bag feature-icon"></i>
+                <div class="feature-title">Shopping</div>
+                <p style="margin-bottom:0">10:00 AM - 8:30 PM<br>Janpath & Palika Bazaar</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-utensils feature-icon"></i>
+                <div class="feature-title">Dining</div>
+                <p style="margin-bottom:0">Restaurants & Cafes<br>Open till Midnight</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-music feature-icon"></i>
+                <div class="feature-title">Nightlife</div>
+                <p style="margin-bottom:0">Central Park Events<br>Pubs & Bars</p>
+            </div>
+        </div>
 
-    <!-- Content -->
-    <table width="800" align="center" cellpadding="20" cellspacing="0" border="1" bordercolor="#dddddd" bgcolor="#ffffff">
-        <tr>
-            <td>
-                <font face="Georgia, Times New Roman, serif" size="5" color="#d35400">Shopping & Culture</font>
-                <br><br>
-                <font face="Arial, Helvetica, sans-serif" size="3">
-                    <p align="justify">Connaught Place, often abbreviated as CP, is one of the main financial, commercial and business centres in New Delhi, India. It is a place of pride for the city and counts among the top heritage structures in New Delhi. It was developed as a showpiece of Lutyens' Delhi with a prominent Central Business District.</p>
-                </font>
-            </td>
-        </tr>
-    </table>
+        <div class="media-grid">
+            <div class="media-box">
+                <img src="images/connaught_place_delh_17dbd48c.jpg" style="width:100%; height:100%; object-fit:cover; opacity:0.6" alt="Audio">
+                <div class="media-overlay">
+                    <div class="play-btn"><i class="fas fa-shopping-cart"></i></div>
+                    <h3>Shopping Guide</h3>
+                    <p style="color:white; margin:0">Best Places to Shop</p>
+                </div>
+            </div>
+            <div class="media-box">
+                <div style="width:100%; height:100%; background: linear-gradient(45deg, #2980b9, #3498db);"></div>
+                <div class="media-overlay">
+                    <div class="play-btn"><i class="fas fa-glass-cheers"></i></div>
+                    <h3>Nightlife</h3>
+                    <p style="color:white; margin:0">CP at Night</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
-    <br>
-
-    <!-- Details Section (New) -->
-    <table width="800" align="center" cellpadding="15" cellspacing="0" border="0" bgcolor="#e8f4f8">
-        <tr>
-            <td width="33%" valign="top">
-                <font face="Arial, Helvetica, sans-serif" color="#2c3e50">
-                    <h3>Key Facts</h3>
-                    <ul>
-                        <li>Georgian-style architecture</li>
-                        <li>Divided into Inner, Middle, and Outer Circles</li>
-                        <li>Hosts Central Park</li>
-                    </ul>
-                </font>
-            </td>
-            <td width="33%" valign="top">
-                <font face="Arial, Helvetica, sans-serif" color="#2c3e50">
-                    <h3>Shopping & Food</h3>
-                    <ul>
-                        <li><b>Shops:</b> 10:00 AM - 8:30 PM</li>
-                        <li><b>Restaurants:</b> Until Midnight</li>
-                        <li><b>Famous For:</b> Palika Bazaar, Janpath</li>
-                    </ul>
-                </font>
-            </td>
-            <td width="33%" valign="top">
-                <font face="Arial, Helvetica, sans-serif" color="#2c3e50">
-                    <h3>Highlights</h3>
-                    <ul>
-                        <li>National Flag at Central Park</li>
-                        <li>Heritage Cinemas (Odeon, Rivoli)</li>
-                        <li>Street Art and Performers</li>
-                    </ul>
-                </font>
-            </td>
-        </tr>
-    </table>
-
-    <br><br>
-
-    <!-- Multimedia Columns -->
-    <table width="800" align="center" cellpadding="10" cellspacing="20" border="0">
-        <tr>
-            <td width="50%" valign="top">
-                <font face="Arial, Helvetica, sans-serif">
-                    <h3><u>Shopping Guide</u></h3>
-                    <table width="100%" bgcolor="#eeeeee" height="150" border="0">
-                        <tr>
-                            <td align="center" valign="middle">
-                                <b>Audio: Where to Shop</b>
-                            </td>
-                        </tr>
-                    </table>
-                    <br>
-                    Listen to tips on the best places to shop and eat in CP.
-                    <br><br>
-                    <audio controls style="width: 100%;">
-                        <source src="#" type="audio/mpeg">
-                    </audio>
-                </font>
-            </td>
-            <td width="50%" valign="top">
-                <font face="Arial, Helvetica, sans-serif">
-                    <h3><u>Nightlife</u></h3>
-                    <table width="100%" bgcolor="#000000" height="150" border="0">
-                        <tr>
-                            <td align="center" valign="middle">
-                                <font color="#ffffff"><b>[ Watch: CP at Night ]</b></font>
-                            </td>
-                        </tr>
-                    </table>
-                    <br>
-                    Experience the vibrant nightlife of Connaught Place.
-                </font>
-            </td>
-        </tr>
-    </table>
-
-    <br><br>
-
-    <!-- Footer -->
-    <table width="100%" bgcolor="#2c3e50" cellpadding="20" cellspacing="0" border="0">
-        <tr>
-            <td align="center">
-                 <font face="Arial" size="2" color="#ffffff">
-                    <a href="index.html"><font color="#ffffff">Home</font></a> &nbsp;|&nbsp;
-                    <a href="about-us.html"><font color="#ffffff">About</font></a> &nbsp;|&nbsp;
-                    <a href="contact-us.html"><font color="#ffffff">Contact</font></a>
-                </font>
-            </td>
-        </tr>
-    </table>
-
+    <footer>
+        <p>&copy; 2025 Delhi Tourism. Designed with passion.</p>
+        <a href="index.html" class="back-btn">Back to Home</a>
+    </footer>
 </body>
 </html>
