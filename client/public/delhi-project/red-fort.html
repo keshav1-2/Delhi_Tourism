@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Fort - Delhi Tourism</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;500&display=swap');
+        :root { --primary: #d35400; --secondary: #2c3e50; --accent: #e67e22; --bg: #f5f6fa; --text: #2d3436; }
+        body { margin: 0; padding: 0; font-family: 'Roboto', sans-serif; background-color: var(--bg); color: var(--text); }
+        header { background: linear-gradient(135deg, var(--primary), var(--accent)); color: white; padding: 0; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .nav-wrapper { padding: 1rem; }
+        nav { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; max-width: 1200px; margin: 0 auto; }
+        nav a { color: white; text-decoration: none; font-weight: 500; padding: 0.5rem 0.8rem; border-radius: 4px; transition: all 0.3s; font-size: 0.9rem; border: 1px solid transparent; }
+        nav a:hover, nav a.active { background: white; color: var(--primary); transform: translateY(-2px); border-color: rgba(255,255,255,0.5); }
+        .hero { height: 60vh; background-image: url('images/red_fort_delhi_af53a968.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; position: relative; color: white; text-align: center; }
+        .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.8)); }
+        .hero-content { position: relative; z-index: 1; max-width: 800px; padding: 2rem; }
+        h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 0.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .container { max-width: 1000px; margin: 3rem auto; padding: 0 1.5rem; }
+        .content-box { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); margin-bottom: 2rem; }
+        .columns { display: flex; gap: 2rem; margin-top: 2rem; flex-wrap: wrap; }
+        .col { flex: 1; min-width: 300px; }
+        .media-placeholder { background: #eee; height: 200px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #7f8c8d; font-weight: bold; margin-bottom: 1rem; position: relative; overflow: hidden; }
+        .media-placeholder::after { content: '►'; font-size: 3rem; color: rgba(0,0,0,0.2); }
+        footer { background: var(--secondary); color: white; text-align: center; padding: 3rem 1rem; margin-top: 4rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-wrapper">
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="akshardham.html">Akshardham</a>
+                <a href="lotus-temple.html">Lotus Temple</a>
+                <a href="humayun-tomb.html">Humayun's Tomb</a>
+                <a href="old-fort.html">Old Fort</a>
+                <a href="india-gate.html">India Gate</a>
+                <a href="red-fort.html" class="active">Red Fort</a>
+                <a href="connaught-place.html">Connaught Place</a>
+                <a href="about-us.html">About Us</a>
+                <a href="contact-us.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Red Fort (Lal Qila)</h1>
+            <p style="font-size: 1.2rem;">The main residence of the Mughal Emperors.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="content-box">
+            <h2 style="color: var(--primary); font-family: 'Playfair Display', serif;">Symbol of Power</h2>
+            <p style="line-height: 1.6;">The Red Fort is a historic fort in the city of Delhi in India that served as the main residence of the Mughal Emperors. Emperor Shah Jahan commissioned construction of the Red Fort on 12 May 1638, when he decided to shift his capital from Agra to Delhi.</p>
+            <p style="line-height: 1.6;">Every year on the Independence day of India (15 August), the Prime Minister hoists the Indian "tricolour flag" at the main gate of the fort and delivers a nationally broadcast speech from its ramparts.</p>
+        </div>
+
+        <div class="columns">
+            <div class="col">
+                <h3 style="border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem;">Audio Guide</h3>
+                <div class="media-placeholder" style="background: #dfe6e9;">
+                    <span>Audio: Shah Jahan's Vision</span>
+                </div>
+                <p>Explore the history of the fort and the vision of Emperor Shah Jahan.</p>
+                <audio controls style="width: 100%; margin-top: 10px;">
+                    <source src="#" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+            <div class="col">
+                <h3 style="border-bottom: 2px solid var(--accent); padding-bottom: 0.5rem;">Virtual Tour</h3>
+                <div class="media-placeholder" style="background: #2d3436; color: white;">
+                    <span>Watch: Inside the Fort</span>
+                </div>
+                <p>Take a virtual walk through the Diwan-i-Aam and Diwan-i-Khas.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Delhi Tourism. All rights reserved.</p>
+    </footer>
+</body>
+</html>
